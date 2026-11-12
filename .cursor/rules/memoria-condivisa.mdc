@@ -1,0 +1,19 @@
+---
+description: Memoria condivisa breve in Git
+alwaysApply: true
+---
+
+# Memoria condivisa
+
+Fonte unica: questo repository.
+
+File di stato:
+- `memory-bank/projectbrief.md`
+- `memory-bank/activeContext.md`
+- `memory-bank/progress.md`
+
+`activeContext.md` e `progress.md` si sintetizzano e si sovrascrivono.
+Restano brevi, sullo stato attuale. Niente diari.
+Lo storico sta nei messaggi di commit.
+Vietato creare documenti sparsi di stato fuori da `memory-bank/`.
+Dati sanitari dell'utente: solo sul dispositivo. Mai in Git.

@@ -1,0 +1,8 @@
+# PWA Monitoraggio Sanitario — regole
+
+- Open source, local-first, senza backend e senza database esterni.
+- I dati sanitari restano sul dispositivo. Mai in chat, log o repository.
+- Memoria: `memory-bank/projectbrief.md`, `activeContext.md`, `progress.md`.
+- `activeContext.md` e `progress.md` si sintetizzano e si sovrascrivono. Niente diari. Lo storico sta nei commit.
+- Vietato creare documenti sparsi di stato fuori da `memory-bank/`.
+- Un pezzo alla volta. Accessibilità: contrasto alto, caratteri grandi, pulsanti chiari.
